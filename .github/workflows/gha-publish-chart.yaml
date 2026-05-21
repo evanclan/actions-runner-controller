@@ -103,6 +103,7 @@ jobs:
       - name: Build & push controller image
         uses: docker/build-push-action@d08e5c354a6adb9ed34480a06d141179aa583294
         with:
+          context: .
           file: Dockerfile
           platforms: linux/amd64,linux/arm64
           build-args: VERSION=${{ inputs.release_tag_name }}

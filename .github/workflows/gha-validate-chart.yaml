@@ -96,6 +96,7 @@ jobs:
         uses: docker/build-push-action@d08e5c354a6adb9ed34480a06d141179aa583294
         if: steps.list-changed.outputs.changed == 'true'
         with:
+          context: .
           file: Dockerfile
           platforms: linux/amd64
           load: true
